@@ -1,0 +1,90 @@
+.featured-projects{
+    width: 100%;
+    padding: 50px 20px;
+    background-color: aliceblue;
+}
+
+.projects-title{
+    text-align: center;
+}
+
+.projects-list{
+    gap: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 2px solid lightgray;
+    border-radius: 10px;
+      box-shadow: 0 3px 15px -3px rgba(60, 80, 140, 0.14), 0 1.5px 8px 0px rgba(40, 60, 90, 0.09);
+      transition: box-shadow 0.24s;
+
+}
+
+.project-card img{
+    width: 100%;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    
+}
+
+.project-content{
+    height: 100%;
+    padding: 10px;
+    background-color: rgb(249, 249, 249);
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+.project-content h3{
+    margin: 0px;
+}
+
+.project-progress {
+  width: 100%;
+  background: #e2eaf3;
+  border-radius: 99px;
+  height: 8px;
+  margin: 14px 0 6px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg,#43bea2 80%,#e2eaf3 100%);
+  border-radius: 99px;
+  height: 8px;
+  width: 0; /* Se define en línea por HTML según el % */
+  transition: width 0.4s;
+}
+
+/* Dinero recaudado y meta, alineados */
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-family: 'Lato';
+  margin-top: 5px;
+}
+
+.raised {
+  color: #43bea2;
+  font-weight: 600;
+}
+.goal {
+  color: #999;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+@media (min-width:768px) {
+    .projects-list{
+        flex-direction: row;
+    }
+}

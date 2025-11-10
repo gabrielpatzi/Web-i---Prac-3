@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - Impulse</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/login/style.css">
+</head>
+<body>
+  <main class="main-container">
+    <section class="login-section">
+      <div class="login-logo">
+        <h1 class="login-title">Impulse</h1>
+      </div>
+      <div class="login-card">
+        <div class="login-heading">
+          <p class="login-heading-title">Bienvenido de nuevo</p>
+          <p class="login-heading-desc">Inicia sesión para continuar en la plataforma</p>
+        </div>
+        <form class="login-form">
+          <div class="form-group">
+            <label for="email" class="form-label">Correo electrónico</label>
+            <input class="form-input" id="email" type="email" placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="password" class="form-label">Contraseña</label>
+            <div class="input-password">
+              <input class="form-input" id="password" type="password" placeholder="Ingresa tu contraseña">
+              <button class="btn-password-toggle" type="button">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="form-meta">
+            <a href="#" class="form-link-forgot">¿Olvidaste tu contraseña?</a>
+          </div>
+          <button type="submit" class="btn-login-submit">Iniciar Sesión</button>
+          <p class="form-register-text">¿Aún no tienes una cuenta? <a href="#" class="form-link-register">Regístrate</a></p>
+        </form>
+      </div>
+      <div class="notification-info">
+        <i class="fa-solid fa-circle-info notification-info-icon"></i>
+        <p class="notification-info-text">
+          <strong>Recuerda:</strong> Si es tu primer inicio de sesión, revisa tu correo electrónico para activar tu cuenta.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

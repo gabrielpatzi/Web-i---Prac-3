@@ -1,0 +1,114 @@
+.how-it-works{
+    width: 100%;
+    
+    border-radius: 18px;
+    box-shadow: 0 4px 28px -6px rgba(45,73,155,0.10);
+    padding: 32px 12px 24px 12px;
+    
+    margin: auto;
+}
+.how-steps{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.how-title{
+    text-align: center;
+}
+.how-title h2{
+    margin: 0px;
+    font-size: 26px;
+    color: #333333;
+    font-family: "Merriweather";
+}
+.how-title p{
+    font-size: 13px;
+    color: #4b5563;
+    font-family: "Lato",sans-serif;
+}
+.step{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+      gap: 16px;
+      
+}
+.step-description{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.step-icon {
+  min-width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #cff6f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1.5px 7px -2px #39aaa822;
+}
+.step-icon i {
+  font-size: 24px;
+  color: #39aaa8;
+}
+
+.step-description h3,.step-description p{
+    margin: 0px;
+}
+
+.step-description h3{
+    font-size: 15px;
+    color: #333333;
+    font-family: "Lato", sans-serif;
+}
+
+.step-description p{
+    font-size: 13px;
+    color: #4b5563;
+    font-family: "Lato", sans-serif;
+}
+
+@media (min-width:768px) {
+    .how-steps{
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 24px;
+    }
+    .step{
+          flex: 1 1 0;
+        align-items: center;
+         max-width: 275px; /* ajusta según tu diseño */
+        height: auto;
+        flex-direction: column;
+    }
+
+    .step-description{
+        text-align: center;
+        gap: 15px;
+    }
+        
+    .step-description h3{
+        font-size: 20px;
+        color: #333333;
+        font-family: "Lato", sans-serif;
+    }
+
+    .step-description p{
+        font-size: 16px;
+        color: #4b5563;
+        font-family: "Lato", sans-serif;
+    }
+    .how-title h2{
+        margin: 0px;
+        font-size: 36px;
+        color: #333333;
+        font-family: "Merriweather";
+    }
+    .how-title p{
+        font-size: 16px;
+        color: #4b5563;
+        font-family: "Lato",sans-serif;
+    }
+}

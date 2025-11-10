@@ -1,0 +1,62 @@
+.explore-pagination {
+    width: 100%;
+
+}
+
+.pagination-btns{
+      display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  margin: 0px ;
+  padding: 20px;
+}
+
+.pg-btn {
+    padding: 0px;
+  background: none;
+  border: none;
+  color: #373b4d;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 0.95rem;
+  width: 30px;
+  height: 45px;
+  line-height: 1;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  transition: background 0.13s, color 0.13s, box-shadow 0.13s;
+  cursor: pointer;
+  outline: none;
+}
+
+.pg-btn:disabled {
+  color: #b2b8c4;
+  cursor: default;
+  background: none;
+}
+
+
+
+.pg-btn:hover:not(:disabled):not(.pg-btn-active) {
+  background: #eceff4;
+  color: #1a202d;
+}
+
+.pg-dots {
+  color: #9497a8;
+  font-size: 1.25rem;
+  padding: 0px;
+  letter-spacing: 3px;
+  user-select: none;
+}
+
+@media (min-width:768px) {
+    .pg-btn{
+        font-size: 1.27rem;
+    }
+}

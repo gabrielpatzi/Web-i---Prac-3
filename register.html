@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Impulse</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/register/style.css">
+</head>
+<body>
+  <main class="main-container">
+    <section class="register-section">
+      <div class="register-logo">
+        
+        <h1 class="register-title">Impulse</h1>
+      </div>
+      <div class="register-card">
+        <div class="register-heading">
+          <h2 class="register-heading-title">Crea tu Cuenta para Empezar a Apoyar Proyectos</h2>
+        </div>
+        <form class="register-form">
+          <div class="form-group">
+            <label for="fullname" class="form-label">Nombre Completo</label>
+            <input class="form-input" id="fullname" type="text" placeholder="Ingresa tu nombre completo">
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Correo Electrónico</label>
+            <input class="form-input" id="email" type="email" placeholder="tu.correo@ejemplo.com">
+          </div>
+          <div class="form-group">
+            <label for="password" class="form-label">Contraseña</label>
+            <div class="input-password">
+              <input class="form-input" id="password" type="password" placeholder="Crea una contraseña segura">
+              <button class="btn-password-toggle" type="button" aria-label="Mostrar contraseña">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="password-confirm" class="form-label">Confirmar Contraseña</label>
+            <div class="input-password">
+              <input class="form-input" id="password-confirm" type="password" placeholder="Vuelve a escribir la contraseña">
+              <button class="btn-password-toggle" type="button" aria-label="Mostrar contraseña">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="form-terms">
+            <input id="terms-checkbox" class="form-checkbox" type="checkbox">
+            <label for="terms-checkbox" class="form-terms-label">
+              Al registrarte, aceptas nuestros <a href="#" class="form-link">Términos de Servicio</a> y nuestra <a href="#" class="form-link">Política de Privacidad</a>.
+            </label>
+          </div>
+          <button type="submit" class="btn-register-submit">Crear Mi Cuenta</button>
+          <div class="form-helper-text">
+            ¡Casi listo! Te enviaremos un correo electrónico para que actives tu cuenta.
+          </div>
+        </form>
+        <div class="register-footer-link">
+          ¿Ya tienes una cuenta?
+          <a href="#" class="form-link">Inicia sesión</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorar Proyectos - Impulse</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/projects-list/header.css">
+  <link rel="stylesheet" href="css/projects-list/explore.css">
+  <link rel="stylesheet" href="css/projects-list/projects.css">
+  <link rel="stylesheet" href="css/projects-list/pagination.css">
+
+</head>
+<body>
+  <main class="main-container">
+    <header class="header-container">
+            <div class="header-div">
+                
+                <h1>Impulse</h1>
+                <h2>Explorar Proyectos</h2>
+                <nav class="menu-nav">
+                    <label class="menu-mobile-label" for="menu-switch">
+                        <i class="fa-solid fa-bars"></i>
+                    </label>
+                    <input id="menu-switch" type="checkbox">
+                    <ul>
+                        <li><a href="#">Explorar Proyectos</a></li>
+                        <li><a href="#">Cómo Funciona</a></li>
+                        <li><a href="#">Iniciar un Proyecto</a></li>
+                    </ul>
+                </nav>
+                <div class="user-actions">
+                    <button class="btn-login" type="submit">
+                         <i class="fa-regular fa-user"></i>
+                         <p>Iniciar Sesión</p>
+                        </button>
+                    <button class="btn-register" type="submit">
+                        <i class="fa-solid fa-user-plus"></i>
+                    <p>Registrarse</p>
+                    </button>
+                </div>
+            </div>
+    </header>
+
+    <section class="explore-heading">
+      <h2>Descubre tu Próximo Proyecto Favorito</h2>
+      <p>Explora y apoya las ideas innovadoras que están cambiando el mundo.</p>
+    </section>
+    
+    <section class="explore-search">
+      <form class="search-form">
+        <div class="search-bar">
+          <button id="btn-search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          <input  type="text" class="search-input" placeholder="Buscar por tecnología, arte, música..." />
+        </div>
+        <div class="search-chips">
+          <button class="chip">Tecnología</button>
+          <button class="chip">Arte</button>
+          <button class="chip chip-selected">Música</button>
+          <button class="chip">Tendencias</button>
+          <button class="chip">Más Recientes </button>
+        </div>
+      </form>
+    </section>
+
+   <section class="project-grid">
+    <div class="project-card">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF7FbY0T1Pw4akkSOv8F1FYGP_Cyolo-eguhQ7wpJMTeWI7jZKHh6uj0u-qe8a-bRgQnLYKif4jDgSLtedp32b-xWfVKpvWiB95018wVp-h6rW-IdfdQtLaZR_U5Ibfbx2hGf6wMdXEFxZ4WptxMSkBPF9Fla1YMfcmUiC7B0nj9YgFsYrK2XJdJ1nprxfJm4teJbPpi6Dsjg_PeWUa_w9drmaKCoSzgfgqtPUS66_JSXJ9eXNBG59rjC3NLM59UlBSwYVj4GQe10-" alt="">
+      <div class="project-content">
+        <h3>Innovador Gadget Ecológico</h3>
+        <div class="project-author">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc4YiLx97mCaFhm26bLrhKF_6AawsPpH4gnP0xCSnaXTvhUuVK5J9b6uwUEEGRe1F1BnpMP-F-p7gWOhmaJdoUCCno0Xt46mcy65rxLT5fTOHdqrEOZbwCKZLWymbXlxA9l705kodDaJ58cjhJTlCNljVBIqk8_uM2A1fIBWacu1LKnBjbSppwBjecb3h4rsWkmoaWh50dHDwIV8qBKVuUpXLBXj4cexvc0qPey73OcmqOgCPF2s6N7PmOHClgy-o_D91QXYgWZsUH" alt="">
+          <span>Por Ana Torres</span>
+        </div>
+        <div class="money-goal">
+          <span class="percent-goal">75% financiado</span>
+          <span class="goal">Meta: $10,000</span>
+        </div>
+        <div class="project-progress">
+          <div class="progress-bar" style="width:75%"></div>
+        </div>
+        <div class="project-meta">
+          <span>$7,500 recaudados</span>
+          <span>12 días restantes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOt64iWzZg9PGiyeJyYZmrmcfaTrQjlImUkbDvq8t_opfQvqYuhudy0ejRLXCEciIWnx6qXdpeJ2jURi-JalhpySLX8CN_9WWHUzvWmQ4PMW4b2C_drnVvFWMJOY-w3y2yJZi2PyloFr7fwTLVgH--FNqsDOrWWRURM29aAJXb7ol_mPJppzhl9EH0WNi5HuY06JS0_lgWZpOqIgY-Pva3tf4d1irAef12QCOjZpsBcjqwx4nCoVrxn5uQJkMhkQb_BI7R9Fds90G1" alt="">
+      <div class="project-content">
+        <h3>Cortometraje 'El Viaje'</h3>
+        <div class="project-author">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPiMNcUgwV6AYzM0pCzxIp6xvf0XFTmKUXmj8mgwouQC6aPQO_8OyImOoFaP2QYc1IKipbddGApkoa__04fZJa1aE22hyHLboDaENWB6X4nu2fLYhshYHVQPij_D3m3a4GSAcc0QSRG5LfulQpPVjxRQ6Jbi99kaEKXFaFmJDvmnWjruKvGjHYjnoZKwu36HUlltEHl2vRy1Qesj9ys29-plpLd5tfLt06t5jdvosF1GW0dD8p-f4eprUZ7CBD00YvT49ODxu4U8Kq" alt="">
+          <span>Por Carlos Ruiz</span>
+        </div>
+        <div class="money-goal">
+          <span class="percent-goal">75% financiado</span>
+          <span class="goal">Meta: $10,000</span>
+        </div>
+        <div class="project-progress">
+          <div class="progress-bar" style="width:42%"></div>
+        </div>
+        <div class="project-meta">
+          <span>$2,100 recaudados</span>
+          <span>35 días restantes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuABRExMVesog0OYc8C7Z5Fl7Ui4f7qYl6__yqYfjmIV3mjjv1pBUTXifSjfZn8BWrL092Q6pv3ubT_T7T9TgkdLyHjWTdWjNwgE53pLlEHfCu6LlAlSJS43m0Qp7B6iFsx0PHDw4PftTaXkvjLNUec3dxwp4Xsm0SWaRokshD3B2bP05dmWEhihyaFn3uZhTYn6uI-wiYjevWmhqTHP8ygaC4FF96zXqBAicetk3a4LvJDFx7uKHBe36oC0NV3bSc_N_KqsO0lhGnH3" alt="">
+      <div class="project-content">
+        <h3>Álbum 'Ecos Urbanos'</h3>
+        <div class="project-author">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDarlU019chEgz6farGSi5BJvl50JviatW1SWGda2KEeC6fGiiWnrixXd-J43qVj262upqH4uPol9R1ZeMt8R4pfNTI1vDgt-MPWji3h8nJicKoPE9o-4_9hDpeYNEQkKQuu_H980XCthCOJEu_wjnwXxiRxdcaifNrwGX__z4YIIgqj46z8bh1bIV819mBixbWu8QlYPaHU92PmAN4KKfwqQ4Rn3y0DK7dPBvuD4TP6tEZad_Wv7S9EwwVEIlQPMbBAuTbJyr8AAGW" alt="">
+          <span>Por Sofía Gómez</span>
+        </div>
+        <div class="money-goal">
+          <span class="percent-goal">75% financiado</span>
+          <span class="goal">Meta: $10,000</span>
+        </div>
+        <div class="project-progress">
+          <div class="progress-bar" style="width:100%"></div>
+        </div>
+        <div class="project-meta">
+          <span>$3,300 recaudados</span>
+          <span>3 días restantes</span>
+        </div>
+      </div>
+    </div>
+</section>
+
+
+    <section class="explore-pagination">
+        <div class="pagination-btns">
+          <button class="pg-btn" disabled><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="pg-btn pg-btn-active">1</button>
+          <button class="pg-btn">2</button>
+          <button class="pg-btn">3</button>
+          <span class="pg-dots">...</span>
+          <button class="pg-btn">8</button>
+          <button class="pg-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+  </main>
+  <script>
+        const headerDiv = document.querySelector('.header-div');
+        const openSearch = document.getElementById('openSearch');
+        const closeSearch = document.getElementById('closeSearch');
+        const searchInput = document.getElementById('searchInput');
+
+        openSearch.onclick = () => {
+        // solo expandir en móvil
+        if(window.innerWidth < 1024){
+            headerDiv.classList.add('search-active');
+            searchInput.style.display = "block";
+            closeSearch.style.display = "block";
+            setTimeout(()=> searchInput.focus(), 100);
+        }
+        };
+        closeSearch.onclick = () => {
+        headerDiv.classList.remove('search-active');
+        searchInput.style.display = "none";
+        closeSearch.style.display = "none";
+        };
+
+    </script>
+</body>
+</html>

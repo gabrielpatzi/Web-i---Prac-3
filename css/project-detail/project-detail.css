@@ -1,0 +1,420 @@
+.main-container {
+  background: #f6f6f6;
+  padding-bottom: 40px;
+}
+
+/* Contenido principal */
+.project-details-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 0 14px;
+}
+@media (min-width:320px) {
+  .project-details-main{
+    display: flex;
+  flex-direction: column;}
+  
+.project-title{order: 2;
+margin: 0px;}
+.project-main-img{order: 1;}
+.project-author-bar{order: 3;}
+.project-tabs{order: 4;}
+.project-description{order: 5;}
+}
+
+@media (min-width :768px) {
+  .author-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-family: 'Lato', sans-serif;
+  font-size: 15px!important;
+  color: #454545;
+}
+
+
+.btn-view-profile {
+  background: none;
+  color: #1ca38d;
+  font-size: 15px!important;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  padding: 3px 22px 3px 6px;
+  font-family: 'Lato', sans-serif;
+  transition: color 0.15s;
+}
+  .project-title{order: 1;
+  margin: 20px 0px;}
+.project-main-img{order: 2;}
+.project-author-bar{order: 3;}
+.project-tabs{order: 4;}
+.project-description{order: 5;}
+}
+
+
+/* Título */
+.project-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  color: #23253a;
+  margin-bottom: 20px;
+  line-height: 1.18;
+}
+
+/* Imagen principal */
+.project-main-img {
+  width: 100%;
+  aspect-ratio: 16/6;
+  min-height: 150px;
+  max-height: 320px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 20px;
+}
+
+/* Barra autor y botón perfil */
+.project-author-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 13px;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-family: 'Lato', sans-serif;
+  font-size: 13px;
+  color: #454545;
+}
+
+.author-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #f0eeea;
+}
+
+.btn-view-profile {
+  background: none;
+  color: #1ca38d;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  padding: 3px 22px 3px 6px;
+  font-family: 'Lato', sans-serif;
+  transition: color 0.15s;
+}
+.btn-view-profile:hover {
+  color: #12735e;
+}
+
+/* Tabs navegación */
+.project-tabs ul {
+  display: flex;
+  gap: 30px;
+  border-bottom: 1px solid #e8eae5;
+  margin-bottom: 11px;
+  padding-left: 0;
+  list-style: none;
+}
+.project-tabs li {
+  margin-bottom: -1px;
+}
+.project-tabs a {
+  text-decoration: none;
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: #898f9f;
+  padding: 0 0 12px 0;
+  display: inline-block;
+  border-bottom: 2.5px solid transparent;
+  transition: color .2s, border-bottom .2s;
+}
+.project-tabs a.active {
+  color: #198754;
+  border-bottom: 2.5px solid #198754;
+  font-weight: 700;
+}
+
+/* Contenido descripción */
+.project-description {
+  font-family: 'Lato', sans-serif;
+  background: #fff;
+  border-radius: 12px;
+  padding: 17px 28px 18px 24px;
+  box-shadow: 0 4px 24px -12px #3331;
+  border: 1px solid #eaeaea;
+}
+.project-description h3 {
+  margin-top: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #17494c;
+  letter-spacing: 0.01em;
+  margin-bottom: 5px;
+}
+.project-description p,
+.project-description ul {
+  font-size: 1.04rem;
+  color: #222a33;
+  font-family: 'Lato', sans-serif;
+}
+.project-description ul {
+  margin-top: 6px;
+  margin-bottom: 12px;
+  padding-left: 16px;
+}
+.project-description li {
+  margin-bottom: 2px;
+}
+
+/* Sidebar */
+.project-details-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.project-detail-box {   
+  
+  border-radius: 14px;
+  padding: 21px 20px 16px 20px;
+  margin-bottom: 0;
+  
+}
+
+/* Progreso de fondos */
+.funding-progress-info {
+  margin-bottom: 10px;
+}
+.funding-percent {
+  color: #24c496;
+  font-weight: 700;
+  font-family: 'Lato', sans-serif;
+  font-size: 1.09rem;
+  margin-bottom: 8px;
+}
+.progress-bar-bg {
+  width: 100%;
+  background: #e5efe7;
+  height: 9px;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+.progress-bar-fill {
+  background: #24c496;
+  height: 9px;
+  border-radius: 99px;
+  transition: width .22s;
+}
+.funding-raised {
+  margin-top: 5px;
+  font-size: 1.2rem;
+  font-family: 'Montserrat', sans-serif;
+  color: #198754;
+  font-weight: 700;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.funds-description {
+  font-size: 1rem;
+  color: #616466;
+  font-weight: 400;
+  font-family: 'Lato', sans-serif;
+}
+
+/* Datos extra: donantes y días */
+.funding-extra-data {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  margin: 18px 0 8px 0;
+}
+.donors-number, .days-left {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #393d4c;
+  display: block;
+}
+.donors-label, .days-label {
+  font-size: 0.97rem;
+  font-family: 'Lato', sans-serif;
+  color: #b9bcc8;
+  margin-top: 1px;
+}
+
+/* Acciones sidebar */
+.project-actions {
+  display: flex;
+  gap: 9px;
+  flex-direction: column;
+  margin-top: 9px;
+}
+.btn-donate {
+  width: 100%;
+  background: #198754;
+  color: #fff;
+  border-radius: 9px;
+  border: none;
+  height: 43px;
+  font-size: 1.08rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 2px;
+  transition: background .15s;
+}
+.btn-donate:hover {
+  background: #24c496;
+}
+.btn-favorite {
+  width: 100%;
+  background: #e8faf4;
+  color: #198754;
+  border-radius: 9px;
+  border: none;
+  height: 43px;
+  font-size: 1.08rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  transition: background .11s, color .13s;
+}
+.btn-favorite:hover {
+  background: #c6efe2;
+  color: #12735e;
+}
+
+.contributor-detail{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Contribuidores */
+.contributors-title {
+  font-size: 1.08rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #23253a;
+  margin-bottom: 10px;
+}
+.contributors-list {
+
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.contributors-list li {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+.contributor-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #f0eeea;
+}
+.contributor-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #393d4c;
+}
+.contributor-amount {
+  font-size: 0.98rem;
+  font-family: 'Lato', sans-serif;
+  color: #b9bcc8;
+  font-weight: 400;
+  display: none;
+}
+
+
+@media (min-width:768px) {
+  .project-detail-box {   
+  background: #fff;
+  border-radius: 14px;
+  padding: 21px 20px 16px 20px;
+  margin-bottom: 0;
+  box-shadow: 0 3px 16px -8px #3433350a;
+  border: 1px solid #eaeaea;
+  }
+  .contributor-amount{
+    display: block;
+  }
+}
+/* Responsive ajustes menores */
+@media (max-width: 700px) {
+  .project-description,
+  .project-detail-box {
+    padding: 10px 8px 9px 8px;
+  }
+  .project-title {
+    font-size: 1.3rem;
+  }
+  .main-container {
+    padding-bottom: 20px;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .contributors-list{
+    flex-direction: column;
+    
+  }
+  .contributors-list li{
+    flex-direction: row;
+
+  }
+
+  .contributor-amount {
+    text-align: left;
+  }
+
+  .project-details-container {
+    padding: 20px;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 36px;
+    max-width: 1200px;
+  }
+  .project-details-main {
+    flex: 2 1 0;
+  }
+  .project-details-sidebar {
+    flex: 1 1 0;
+    max-width: 350px;
+  }
+}

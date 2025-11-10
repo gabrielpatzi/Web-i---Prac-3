@@ -1,0 +1,173 @@
+/* --- MÓVIL --- */
+.explore-heading{
+    background-color:aliceblue;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    text-align: center;
+    display: none;
+}
+
+.explore-heading h2{
+    margin: 0px 0px;
+      font-family: 'Montserrat', sans-serif;
+  color: #2d3244;
+  font-weight: 900;
+  font-size: 2.6rem;
+  line-height: 1.13;
+  
+  letter-spacing: -0.5px;
+
+}
+
+
+.explore-heading p{
+     font-family: 'Lato', sans-serif;
+    color: #9299A8;
+    font-weight: 400;
+    font-size: 1.15rem;
+    margin: 0;
+    
+}
+.explore-search{
+    background-color: aliceblue;
+}
+.search-form {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#btn-search{
+    background-color: transparent;
+    border: 0px;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 8px -2px #3cbba81a;
+  
+  border: none;
+  
+}
+
+.search-bar i {
+  font-size: 18px;
+  color: #919dad;
+  margin-right: 10px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: transparent;
+  width: 100%;
+  padding: 6px 0;
+  color: #333;
+}
+
+.search-input::placeholder{
+    color: white;
+}
+
+
+
+.search-chips {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin-top: 0;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.chip {
+  border: none;
+  background: white;
+  color: #455164;
+  font-size: 15px;
+  font-family: "Lato", sans-serif;
+  font-weight: 500;
+  padding: 7px 17px;
+  border-radius: 19px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  margin-bottom: 0;
+}
+
+.chip-selected, .chip.active {
+  background: #41bda3;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* --- TABLET / DESKTOP --- */
+@media (min-width:768px) {
+    .explore-heading{
+        display: flex;
+    }
+  .explore-search {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+  }
+  .search-form {
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .search-bar {
+    margin-bottom: 15px;
+    padding: 9px 24px;
+    height: 54px;
+    font-size: 18px;
+    border-radius: 11px;
+    box-shadow: 0 1px 11px -2px #d0e0f442;
+  }
+  .search-bar i {
+    font-size: 21px;
+    color: #919dad;
+    margin-right: 13px;
+  }
+  .search-input::placeholder{
+    color: #919dad;
+  }
+  .search-input {
+    font-size: 17px;
+    padding: 6px 0;
+  }
+  .search-chips {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 2px;
+    margin-bottom: 6px;
+  }
+  .chip {
+    font-size: 17px;
+    padding: 10px 22px;
+    border-radius: 20px;
+    background: white;
+    font-weight: 500;
+    transition: background 0.13s, color 0.13s;
+  }
+  .chip-selected, .chip.active {
+    background: #3e6be6;
+    color: #fff;
+    font-weight: 600;
+  }
+}
